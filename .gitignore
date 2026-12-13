@@ -1,0 +1,42 @@
+# Large raw dataset files (keep pack_submission.py, README.md, packed_sample_submission.csv)
+DS Bootcamp Classic ML + LLM 27w1/train.csv.gz
+DS Bootcamp Classic ML + LLM 27w1/test.csv.gz
+DS Bootcamp Classic ML + LLM 27w1/sample_submission.csv
+
+# Binary / cache / model artifacts
+*.csv.gz
+*.parquet
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.cbm
+*.ubj
+
+# Large uncompressed submissions (keep compact submission-top10.txt and submissions_registry.csv)
+submission.csv
+**/submission.csv
+dataset_*.txt
+
+# Training logs & CatBoost artifacts
+catboost_info/
+**/catboost_info/
+events.out.tfevents*
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
